@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/nixchan/banner.webp" alt="Nixchan coding, thinking, building, debugging and hugging a penguin" width="100%">
+  <img src="assets/nixchan/banner.webp" alt="Nixchan in a midnight workshop with Jihoo code, a geometry notebook, and a Graft mug" width="100%">
 </p>
 
 <p align="center">
