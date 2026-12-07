@@ -1,12 +1,13 @@
 {
   "username": "jihoo12",
-  "seed": "b0f66a62",
+  "seed": "b5f67241",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 182925,
-  "contributions": 9076,
+  "bananas": 46495,
+  "monuments": 6,
+  "contributions": 9079,
   "activeDays": 288,
   "buildings": [
     {
@@ -51,5 +52,6 @@
     }
   ],
   "holiday": null,
-  "lastEvent": "DAY 365: A contribution meteor shower! 35 commits in one day. The banana pile grows suspiciously tall."
+  "season": "Winter",
+  "lastEvent": "DAY 365: A contribution meteor shower! 38 commits in one day. The banana pile grows suspiciously tall."
 }
