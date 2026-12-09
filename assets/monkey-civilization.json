@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "9c02ff1d",
+  "seed": "0bcc2a14",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 47084,
+  "bananas": 49756,
   "monuments": 6,
-  "contributions": 9104,
-  "activeDays": 289,
+  "contributions": 9218,
+  "activeDays": 290,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 188
+      "builtOnDay": 187
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: A contribution meteor shower! 25 commits in one day. The banana pile grows suspiciously tall."
+  "lastEvent": "DAY 365: The wifi password is written on a leaf. The leaf blows away. DEC 9."
 }
