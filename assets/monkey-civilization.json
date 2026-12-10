@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "0bcc2a14",
+  "seed": "4612d0ba",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 49756,
+  "bananas": 50696,
   "monuments": 6,
-  "contributions": 9218,
+  "contributions": 9258,
   "activeDays": 290,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 187
+      "builtOnDay": 186
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: The wifi password is written on a leaf. The leaf blows away. DEC 9."
+  "lastEvent": "DAY 365: The future is bright and sticky. The bananas are proud."
 }
