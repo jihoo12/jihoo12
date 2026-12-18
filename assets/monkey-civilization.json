@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "68a20557",
+  "seed": "07d86227",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 58585,
+  "bananas": 58916,
   "monuments": 6,
-  "contributions": 9594,
-  "activeDays": 297,
+  "contributions": 9608,
+  "activeDays": 298,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 179
+      "builtOnDay": 178
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: A monkey discovers fire. Then sits on it. DEC 17."
+  "lastEvent": "DAY 365: The future is bright and sticky. The bananas are proud."
 }
