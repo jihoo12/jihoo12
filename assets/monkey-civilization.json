@@ -1,54 +1,54 @@
 {
   "username": "jihoo12",
-  "seed": "07d86227",
+  "seed": "d87bb6f0",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 58916,
+  "bananas": 59131,
   "monuments": 6,
-  "contributions": 9608,
-  "activeDays": 298,
+  "contributions": 9617,
+  "activeDays": 299,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 178
+      "builtOnDay": 177
     }
   ],
   "holiday": null,
