@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "d87bb6f0",
+  "seed": "f26fda5b",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 59131,
-  "monuments": 6,
-  "contributions": 9617,
-  "activeDays": 299,
+  "bananas": 100,
+  "monuments": 7,
+  "contributions": 10235,
+  "activeDays": 300,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 177
+      "builtOnDay": 176
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: The future is bright and sticky. The bananas are proud."
+  "lastEvent": "DAY 365: The seventh golden banana is unveiled. It is slightly larger, on purpose."
 }
