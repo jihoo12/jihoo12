@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "f26fda5b",
+  "seed": "1dd0fb0f",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 100,
+  "bananas": 4317,
   "monuments": 7,
-  "contributions": 10235,
-  "activeDays": 300,
+  "contributions": 10415,
+  "activeDays": 301,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 176
+      "builtOnDay": 175
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: The seventh golden banana is unveiled. It is slightly larger, on purpose."
+  "lastEvent": "DAY 365: A contribution meteor shower! 140 commits in one day. The banana pile grows suspiciously tall."
 }
