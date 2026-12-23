@@ -1,57 +1,57 @@
 {
   "username": "jihoo12",
-  "seed": "eb6f12e2",
+  "seed": "304159f2",
   "age": "SPACE AGE",
   "level": 50,
   "population": 32,
   "capacity": 32,
-  "bananas": 7106,
+  "bananas": 9591,
   "monuments": 7,
-  "contributions": 10534,
-  "activeDays": 302,
+  "contributions": 10640,
+  "activeDays": 303,
   "buildings": [
     {
       "id": "dwellings",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "farm",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "community",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "workshop",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "culture",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "wonder",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "energy",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     },
     {
       "id": "spaceport",
       "level": 4,
-      "builtOnDay": 174
+      "builtOnDay": 173
     }
   ],
   "holiday": null,
   "season": "Winter",
-  "lastEvent": "DAY 365: A contribution meteor shower! 65 commits in one day. The banana pile grows suspiciously tall."
+  "lastEvent": "DAY 365: A contribution meteor shower! 62 commits in one day. The banana pile grows suspiciously tall."
 }
